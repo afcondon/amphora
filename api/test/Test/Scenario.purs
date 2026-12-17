@@ -28,7 +28,7 @@ import Data.Either (Either(..))
 import Data.Maybe (Maybe(..))
 import Data.Tuple (Tuple(..))
 import Foreign.Object as Object
-import Hawser.Http (Endpoint(..), Wire, call)
+import Hawser.Http (Endpoint, Wire, call, endpointName)
 
 type Step =
   { name :: String
@@ -52,9 +52,11 @@ beta = "f44e64e75f3948e9f73f8dfa94721c4ce8cbb4f265c4790c702b2d41cfbf2753"
 
 -- | A step made from the description.
 sent :: forall request reply. String -> Endpoint request reply -> request -> Int -> String -> Step
-sent name described@(Endpoint { name: operation }) request status why = case call described request of
+sent name described request status why = case call described request of
   Right wire -> { name, operation, wire, unmade: "", status, body: Nothing, count: Nothing, why }
   Left tag -> { name, operation, wire: { method: "", path: [], query: [], body: "" }, unmade: tag, status, body: Nothing, count: Nothing, why }
+  where
+  operation = endpointName described
 
 -- | A step written out.
 raw :: String -> String -> String -> Array String -> Array (Tuple String String) -> String -> Int -> String -> Step
