@@ -7,7 +7,7 @@ workspace:
       path: ../../../purescript-hylograph-libs/purescript-hawser
     # Asking a described operation with fetch; for the client's own test.
     hawser-fetch:
-      path: ../../../purescript-hylograph-libs/purescript-hawser/fetch
+      path: ../../../purescript-hylograph-libs/purescript-hawser-fetch
 
 package:
   name: amphora-server
