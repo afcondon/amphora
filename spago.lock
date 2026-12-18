@@ -713,12 +713,8 @@
       }
     },
     "extra_packages": {
-      "hawser": {
-        "path": "../../../purescript-hylograph-libs/purescript-hawser"
-      },
-      "hawser-fetch": {
-        "path": "../../../purescript-hylograph-libs/purescript-hawser-fetch"
-      }
+      "hawser": "0.1.1",
+      "hawser-fetch": "0.1.0"
     }
   },
   "packages": {
@@ -1045,8 +1041,9 @@
       ]
     },
     "hawser": {
-      "type": "local",
-      "path": "../../../purescript-hylograph-libs/purescript-hawser",
+      "type": "registry",
+      "version": "0.1.1",
+      "integrity": "sha256-LkH4baZX4TlJWx2KnuuH/adjBNxgJ6HZ1c0lbkHepNo=",
       "dependencies": [
         "argonaut-core",
         "arrays",
@@ -1065,8 +1062,9 @@
       ]
     },
     "hawser-fetch": {
-      "type": "local",
-      "path": "../../../purescript-hylograph-libs/purescript-hawser-fetch",
+      "type": "registry",
+      "version": "0.1.0",
+      "integrity": "sha256-ue44GCefb3StnLQZSZYL6q2k2qHRpXO8d+nLncVpXGw=",
       "dependencies": [
         "aff",
         "effect",

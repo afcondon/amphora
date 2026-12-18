@@ -3,11 +3,9 @@ workspace:
     registry: 77.13.1
   extraPackages:
     # Wire descriptions: the API in api/ is written with it.
-    hawser:
-      path: ../../../purescript-hylograph-libs/purescript-hawser
+    hawser: "0.1.1"
     # Asking a described operation with fetch; for the client's own test.
-    hawser-fetch:
-      path: ../../../purescript-hylograph-libs/purescript-hawser-fetch
+    hawser-fetch: "0.1.0"
 
 package:
   name: amphora-server
